@@ -489,10 +489,4 @@ The analysis scripts provide the complete structure and scaffolding for:
 - Create interactive dashboard using Power BI or Tableau
 - Export to database for historical tracking
 
-## License
-
-This project is provided as-is for internal use.
-
-## Contact
-
-For questions or issues, contact the data analytics team.
+> **Disclaimer** — This software is provided for educational and demonstration purposes only. See the full [Disclaimer & EULA](./DISCLAIMER.md) for details.
